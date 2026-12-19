@@ -20,7 +20,7 @@
     "@astrojs/sitemap": "^3.7.3",
     "astro": "^7.2.2",
     "gray-matter": "^4.0.3",
-    "katex": "^0.18.4",
+    "katex": "^0.19.1",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
     "unist-util-visit": "^5.1.0"
